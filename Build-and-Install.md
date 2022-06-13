@@ -1,0 +1,28 @@
+## Build
+```
+pip install -r requirements.txt
+python setup.py build_ext --inplace
+```
+**None:** Building for Windows will require a compiler.
+
+
+## Install word_cloud
+```
+pip install . --use-feature=in-tree-build
+```
+
+## Install API
+```
+pip install -r requirements-api.txt
+```
+From ./word_cloud_api directory
+```
+uvicorn api.main:app --host 0.0.0.0 --port 8080 --reload
+```
+
+## API Documentation
+```
+http://<host-ip:port>/docs
+or
+http://<host-ip:port>/redoc
+```
