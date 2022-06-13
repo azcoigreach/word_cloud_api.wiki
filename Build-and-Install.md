@@ -15,7 +15,7 @@ pip install . --use-feature=in-tree-build
 ```
 pip install -r requirements-api.txt
 ```
-From ./word_cloud_api directory
+From ./word_cloud directory
 ```
 uvicorn api.main:app --host 0.0.0.0 --port 8080 --reload
 ```
