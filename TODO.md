@@ -9,4 +9,4 @@
 
 [#fastapi]: https://fastapi.tiangolo.com/
 [#docker]: https://docs.docker.com/
-[#docker-hub]: https://hub.docker.com/r/azcoigreach/word_cloud_api
+[#docker-hub]: https://hub.docker.com/r/azcoigreach/word_cloud
