@@ -1,5 +1,3 @@
-# TODO list
-
 ## Docker
 * [#docker] debug cython will not build properly
 * [#docker-hub] save builds to docker hub
