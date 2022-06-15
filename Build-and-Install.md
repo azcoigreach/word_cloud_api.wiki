@@ -3,7 +3,7 @@
 pip install -r requirements.txt
 python setup.py build_ext --inplace
 ```
-**Note:** Building for Windows will require a compiler.
+**Note:** Building for Windows will require a C++ compiler.
 
 
 ## Install word_cloud
