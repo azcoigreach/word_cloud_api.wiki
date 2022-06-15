@@ -9,8 +9,8 @@ The [azcoigreach/word_cloud_api](https://github.com/azcoigreach/word_cloud_api) 
 * Access all word_cloud parameters to create a completely custom word cloud
 * API documentation at /docs or /redoc
 * Docker deployment with clean word_cloud build
+* Access to all color_pallets
+* Include mask file
+* Include custom fonts (_future_)
 * Multiple output options (_future_)
 * Access to included word_cloud functions (_future_)
-* Access to all color_pallets (_future_)
-* Include custom fonts (_future_)
-* Include mask file (_future_)
