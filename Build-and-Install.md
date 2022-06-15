@@ -15,6 +15,10 @@ pip install . --use-feature=in-tree-build
 ```
 pip install -r requirements-api.txt
 ```
+Setup SQL database for users
+```
+alembic update head
+```
 From ./word_cloud directory
 ```
 uvicorn api.main:app --host 0.0.0.0 --port 8080 --reload
