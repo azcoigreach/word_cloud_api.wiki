@@ -17,7 +17,7 @@ pip install -r requirements-api.txt
 ```
 Setup SQL database for users
 ```
-alembic update head
+alembic upgrade head
 ```
 From ./word_cloud directory
 ```
