@@ -19,7 +19,10 @@ From ./word_cloud directory
 ```
 uvicorn api.main:app --host 0.0.0.0 --port 8080 --reload
 ```
-
+Generate Oauth2 Key
+```
+openssl rand -hex 32
+```
 ## API Documentation
 ```
 http://<host-ip:port>/docs
