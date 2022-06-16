@@ -1,9 +1,9 @@
 Welcome to the [azcoigreach/word_cloud_api](https://github.com/azcoigreach/word_cloud_api) wiki!
 
 ## Overview
-The purpose of this project is to add a fully functional and documented web-based api to [amueller/word_cloud](https://github.com/amueller/word_cloud).
+The purpose of this project is to add a fully functional and documented web-based api to [amueller/word_cloud](https://github.com/amueller/word_cloud).  
 
-The [azcoigreach/word_cloud_api](https://github.com/azcoigreach/word_cloud_api) fork will be developed separately.
+The [azcoigreach/stranger_word_cloud](https://github.com/azcoigreach/stranger_word_cloud) fork will be developed separately.
 
 ## Features
 * Access all word_cloud parameters to create a completely custom word cloud
