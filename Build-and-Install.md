@@ -1,6 +1,6 @@
 ## Build
 ```
-pip install -r requirements.txt
+pip install -r requirements.txt -r requirements-api.txt
 python setup.py build_ext --inplace
 ```
 **Note:** Building for Windows will require a C++ compiler.
