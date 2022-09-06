@@ -10,11 +10,12 @@ python setup.py build_ext --inplace
 ```
 pip install . --use-feature=in-tree-build
 ```
-
+## Docker
+```
+docker-compose -f docker-compose-dev.yml up -d
+```
 
 ## API Documentation
 ```
 http://<host-ip:port>/docs
-or
-http://<host-ip:port>/redoc
 ```
