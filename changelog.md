@@ -6,5 +6,8 @@
 * added Users
 * added Admin functions
   * create user
-  * deactivate user, delete user, make admin user, generate a permanent API token
+  * deactivate user
+  * delete user
+  * make admin user
+  * generate a permanent API token
 
