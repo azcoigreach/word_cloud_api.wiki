@@ -5,5 +5,6 @@
 * added Oauth2
 * added Users
 * added Admin functions
-* * create user, deactivate user, delete user, make admin user, generate a permanent API token
+  * create user
+  * deactivate user, delete user, make admin user, generate a permanent API token
 
